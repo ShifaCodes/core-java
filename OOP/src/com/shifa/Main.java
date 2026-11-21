@@ -1,3 +1,12 @@
+<<<<<<< HEAD
+public class Main{
+    public static void main(String[] args){
+        System.out.println("Hello World!");
+
+    }
+
+}
+=======
 package com.shifa;
 
 public class Main {
@@ -92,3 +101,4 @@ public class Main {
 
         }
 }
+>>>>>>> b31f5b5 (OOP 3 Completed)
