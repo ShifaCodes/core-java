@@ -1,5 +1,7 @@
 package com.shifa.singleton;
 
+import com.shifa.access.A;
+
 public class Singleton {
   private Singleton () {
 

@@ -1,0 +1,44 @@
+package com.shifa.singleton;
+
+import com.shifa.access.A;
+
+import java.util.ArrayList;
+import java.util.Collection;
+
+public class SubClass extends A {
+    public SubClass(int num, String name) {
+
+        super(num, name);
+    }
+
+    public static void main(String[] args) {
+  A obj = new A(45, "Shifa Fatima");
+  //int n = obj.num;
+
+    }
+}
+class SubSubclass extends SubClass {
+
+    public SubSubclass(int num, String name) {
+        super(num, name);
+
+    }
+    public static void main(String[] args) {
+        SubSubclass obj = new SubSubclass(45, "Shifa Fatima");
+        //int n = obj.num;
+
+    }
+}
+
+
+class SubClass2 extends A {
+    public SubClass2(int num, String name) {
+        super(num, name);
+    }
+
+    public static void main(String[] args) {
+        SubClass2 obj = new A(45, "Shifa Fatima");
+        //int n = obj.num;
+
+    }
+}
