@@ -9,5 +9,7 @@ public class SubClass extends A{
   SubClass obj = new SubClass(45, "Shifa Fatima");
   int n = obj.num;
 
+        System.out.println(obj instanceof Object);
+
     }
 }

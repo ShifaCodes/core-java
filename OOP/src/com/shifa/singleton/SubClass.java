@@ -37,7 +37,7 @@ class SubClass2 extends A {
     }
 
     public static void main(String[] args) {
-        SubClass2 obj = new A(45, "Shifa Fatima");
+        SubClass2 obj = new SubClass2(45, "Shifa Fatima");
         //int n = obj.num;
 
     }

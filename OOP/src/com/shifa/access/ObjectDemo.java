@@ -2,9 +2,11 @@ package com.shifa.access;
 
 public class ObjectDemo {
     int num;
+    float gpa;
 
-    public ObjectDemo(int num) {
+    public ObjectDemo(int num, float gpa) {
         this.num = num;
+        this.gpa = gpa ;
     }
 //already covered these 2
     @Override
@@ -26,8 +28,9 @@ public class ObjectDemo {
 
     @Override
     public boolean equals(Object obj) {
-        return super.equals(obj);
+        return this.num == ((ObjectDemo)obj).num;
     }
+
 
     @Override
     protected Object clone() throws CloneNotSupportedException {
@@ -35,8 +38,22 @@ public class ObjectDemo {
     }
 
     public static void main(String[] args) {
-    ObjectDemo obj = new ObjectDemo(34);
-        System.out.println(obj.hashCode());
+    ObjectDemo obj1= new ObjectDemo(12, 56.8f);
+        ObjectDemo obj2 = new ObjectDemo(12 , 78.9f);
+
+        if (obj1 ==  obj2) {
+            System.out.println("obj1 is equal to obj2 ");
+        }
+        if (obj1 .equals(obj2)) {
+            System.out.println("obj1 is equal to obj2 ");
+        }
+
+        System.out.println(obj1.getClass().getName());
+
+
+       // System.out.println(obj.hashCode());
+        //System.out.println(obj2.hashCode());
+
 
     }
 }
